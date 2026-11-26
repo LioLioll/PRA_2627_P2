@@ -7,6 +7,9 @@
 using namespace std;
 template <typename V>
 class TableEntry {
+	private:
+		string key;
+		V value;
 	public:
 		TableEntry();
 		TableEntry(string key);
